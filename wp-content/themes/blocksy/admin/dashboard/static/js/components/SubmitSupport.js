@@ -1,0 +1,41 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<html><body><p>import {
+	createElement,
+	Component,
+	useEffect,
+	useState,
+	Fragment,
+} from '@wordpress/element'
+import { __ } from 'ct-i18n'
+import classnames from 'classnames'
+
+const SubmitSupport = () =&gt; {
+	if (ctDashboardLocalizations.plugin_data.hide_support_section) {
+		return null
+	}
+
+	return (
+		</p><div classname="ct-support-container">
+			<h2>{__('Need help or advice?', 'blocksy')}</h2>
+			<p>
+				{__(
+					'Got a question or need help with the theme? You can always submit a support ticket or ask for help in our friendly Facebook community.',
+					'blocksy'
+				)}
+			</p>
+
+			<div classname="ct-support-buttons">
+				<a href="/wp-content/themes/blocksy/admin/dashboard/static/js/components/%7BctDashboardLocalizations.support_url%7D" classname="ct-button" data-hover="blue" target="_blank">
+					{__('Submit a Support Ticket', 'blocksy')}
+				</a>
+
+				<a href="https://www.facebook.com/groups/blocksy.community" classname="ct-button" data-hover="blue" target="_blank">
+					{__('Join Facebook Community', 'blocksy')}
+				</a>
+			</div>
+		</div>
+	)
+}
+
+export default SubmitSupport
+</body></html>
